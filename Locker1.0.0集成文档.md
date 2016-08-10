@@ -33,10 +33,6 @@
     <!-- These permissions are strongly recommended and will result in higher performance -->
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 ####3.2.2清单文件Application的节点添加以下代码
-
-        <meta-data
-            android:name="com.google.android.gms.version"
-            android:value="@integer/google_play_services_version" />
             
         <activity
             android:name="com.mobvista.msdk.locker.activity.LockerActivity"
